@@ -1,15 +1,19 @@
 #Ask user for their name
 name = input('What\'s your name? ').strip().title() # DOING EVERYTHING ALL AT ONCE
 
-#name = name.strip() #It removes white space from the string.
+# -- It removes white space from the string.
+#name = name.strip() 
 
-#name = name.capitalize() #Capitalizes the string
+# -- Capitalizes the string
+#name = name.capitalize() 
 
-#name = name.title() #Capitalizes each word in the string
+# -- Capitalizes the string
+#name = name.title() ≈
 
-#name = name.strip().title() #Remove white space and capitalize each word.
+# -- Remove white space and capitalize each word.
+#name = name.strip().title() 
 
-# Split user's name into first name and last name
+# -- Split user's name into first name and last name
 first, last = name.split(" ")
 
 #Say hello to the user
